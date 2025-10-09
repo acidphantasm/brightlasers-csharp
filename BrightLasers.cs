@@ -23,11 +23,10 @@ namespace _acidphantasm_brightlasers
     }
 
     [Injectable(TypePriority = OnLoadOrder.PostDBModLoader + 1)]
-    public class BundleExample(ISptLogger<BundleExample> logger) : IOnLoad
+    public class BrightLasers(ISptLogger<BrightLasers> logger) : IOnLoad
     {
         public Task OnLoad()
         {
-            logger.Success("Bundle example loaded!");
             return Task.CompletedTask;
         }
     }
