@@ -3,7 +3,7 @@ using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Spt.Mod;
 using SPTarkov.Server.Core.Models.Utils;
 
-namespace _acidphantasm_brightlasers
+namespace BrightLasers
 {
     public record ModMetadata : AbstractModMetadata
     {
