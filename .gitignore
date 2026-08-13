@@ -16,3 +16,8 @@
 /obj/Debug
 /bin/
 /release/
+/Server/obj
+/Server/bin
+/Client/obj
+/Client/bin
+/Client/release

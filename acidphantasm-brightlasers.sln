@@ -1,6 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "acidphantasm-brightlasers", "acidphantasm-brightlasers.csproj", "{0CEDDF0F-D458-4D04-ACA2-C54FDC688A98}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "acidphantasm-brightlasers", "Server\acidphantasm-brightlasers.csproj", "{EE302B31-1470-4AA6-8A6E-19BA5397C2DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "acidphantasm-brightlasersclient", "Client\acidphantasm-brightlasersclient.csproj", "{71B9A503-6E95-4CCE-A2BC-DE90845CDE57}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -8,9 +10,13 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{0CEDDF0F-D458-4D04-ACA2-C54FDC688A98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{0CEDDF0F-D458-4D04-ACA2-C54FDC688A98}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{0CEDDF0F-D458-4D04-ACA2-C54FDC688A98}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{0CEDDF0F-D458-4D04-ACA2-C54FDC688A98}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE302B31-1470-4AA6-8A6E-19BA5397C2DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE302B31-1470-4AA6-8A6E-19BA5397C2DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE302B31-1470-4AA6-8A6E-19BA5397C2DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE302B31-1470-4AA6-8A6E-19BA5397C2DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71B9A503-6E95-4CCE-A2BC-DE90845CDE57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71B9A503-6E95-4CCE-A2BC-DE90845CDE57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71B9A503-6E95-4CCE-A2BC-DE90845CDE57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71B9A503-6E95-4CCE-A2BC-DE90845CDE57}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
