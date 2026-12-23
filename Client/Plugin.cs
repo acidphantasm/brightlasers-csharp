@@ -2,26 +2,28 @@
 using BrightLasers.Patches;
 using BrightLasers.VersionCheck;
 using BepInEx;
+using BepInEx.Unity.IL2CPP;
 
 namespace BrightLasers
 {
     using Config;
 
-    [BepInPlugin("com.acidphantasm.brightlasers", "acidphantasm-brightlasers", "3.0.0")]
-    public class Plugin : BaseUnityPlugin
+    [BepInPlugin("com.acidphantasm.brightlasers", "acidphantasm-brightlasers", "4.0.0")]
+    [BepInDependency("com.sptushonka.core")]
+    public class Plugin : BasePlugin
     {
-        private void Awake()
+        public override void Load()
         {
-            if (!VersionChecker.CheckEftVersion(Logger, Info, Config))
+            if (!VersionChecker.CheckEftVersion(Log, MetadataHelper.GetMetadata(this), Config))
             {
                 throw new Exception($"Invalid EFT Version");
             }
             
             BrightLasersConfig.InitConfig(Config);
             
-            new LaserBeamAwakePatch().Enable();
-            new LaserBeamCreateLightPatch().Enable();
-            new LaserBeamLateUpdatePatch().Enable();
+            LaserBeamVisuals.Init(Config, AddComponent<LaserBeamColorCycle>());
+            new LaserBeamOnEnablePatch().Enable();
+            new LaserBeamOnDisablePatch().Enable();
         }
     }
 }
